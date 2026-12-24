@@ -9,7 +9,7 @@
   --papier: #fdfeff;
   --ligne: #b5d0ea;
   --marge: #e58a96;
-  --encre: #20398f;
+  --encre: #111;
   --sapin: #2b5a48;
   /* Taille de l'enveloppe, limitée par la largeur et la hauteur de l'écran */
   --l: min(86vw, 460px, 78svh);
@@ -149,7 +149,7 @@ html.lue .banc { z-index: 0; }
   min-height: 34px;
   font: inherit;
   font-size: 17px;
-  color: #55698f;
+  color: #555;
   background: none;
   border: 0;
   text-decoration: underline;
