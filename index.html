@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joyeux Noël frérot</title>
+<meta name="claude:search" content="Une carte de Noël interactive pour un frère : une enveloppe rouge fermée par un pansement, sous la neige. On touche le pansement, l’enveloppe s’ouvre et la lettre manuscrite sur feuille lignée en sort.">
+<meta name="description" content="Une lettre pour mon frère.">
+<meta name="theme-color" content="#3b6a8c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/mansalva.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js', 'ferme');</script>
+</head>
+<body>
+<canvas id="neige" aria-hidden="true"></canvas>
+
+<main class="scene">
+  <div class="env env-dos" aria-hidden="true"></div>
+
+  <article class="lettre" id="lettre" tabindex="-1">
+    <h1>Joyeux Noël frérot!</h1>
+    <p>Cette année pour Noël, je t’achète, je l’espère, une nouvelle paire de genoux.</p>
+    <p>Je te paye un mois de mon programme, qui est super bon pour les blessures aux genoux.</p>
+    <p>Je te souhaite une année remplie de santé.</p>
+    <p class="signature">Ton frère</p>
+    <button type="button" class="refermer" id="refermer">Refermer</button>
+  </article>
+
+  <div class="env env-devant" aria-hidden="true">
+    <svg viewBox="0 0 460 310" preserveAspectRatio="none">
+      <path d="M0 8 L212 176 Q230 190 248 176 L460 8 V300 Q460 310 450 310 H10 Q0 310 0 300 Z" fill="#b3243d"/>
+      <path d="M4 307 L190 160 M456 307 L270 160" stroke="#8f1a30" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </svg>
+    <span class="adresse">Pour mon frérot</span>
+  </div>
+
+  <div class="env env-rabat" aria-hidden="true">
+    <div class="rabat">
+      <div class="face dehors">
+        <svg viewBox="0 0 460 205" preserveAspectRatio="none">
+          <path d="M10 0 H450 Q462 2 452 12 L250 194 Q230 210 210 194 L8 12 Q-2 2 10 0 Z" fill="#c32b46"/>
+        </svg>
+      </div>
+      <div class="face dedans"></div>
+    </div>
+  </div>
+
+  <div class="env env-sceau" aria-hidden="true">
+    <svg class="pansement" viewBox="0 0 170 58">
+      <rect x="1" y="1" width="168" height="56" rx="28" fill="#e6b083"/>
+      <rect x="54" y="1" width="62" height="56" fill="#f3cda9"/>
+      <g fill="#c98d5f">
+        <circle cx="22" cy="20" r="2.6"/><circle cx="22" cy="38" r="2.6"/><circle cx="37" cy="13" r="2.6"/><circle cx="37" cy="29" r="2.6"/><circle cx="37" cy="45" r="2.6"/>
+        <circle cx="148" cy="20" r="2.6"/><circle cx="148" cy="38" r="2.6"/><circle cx="133" cy="13" r="2.6"/><circle cx="133" cy="29" r="2.6"/><circle cx="133" cy="45" r="2.6"/>
+      </g>
+    </svg>
+  </div>
+
+  <button type="button" class="env ouvrir" id="ouvrir" aria-label="Décoller le pansement et ouvrir la lettre"></button>
+</main>
+
+<div class="banc" aria-hidden="true">
+  <svg viewBox="0 0 1000 200" preserveAspectRatio="none">
+    <path d="M0 70 C140 10 260 20 420 62 S760 110 1000 34 V200 H0 Z" fill="#dbe8ef"/>
+    <path d="M0 112 C200 60 330 120 540 104 S860 60 1000 100 V200 H0 Z" fill="#f7fbfd"/>
+  </svg>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
